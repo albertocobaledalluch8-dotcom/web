@@ -1,0 +1,373 @@
+{
+  "lang": "en",
+  "meta": {
+    "title": "Alberto Cobaleda Lluch · Communications and marketing in the pharmaceutical industry",
+    "description": "Corporate Affairs Graduate at Sanofi in Barcelona. Background, projects and contact details for Alberto Cobaleda Lluch.",
+    "url": ""
+  },
+  "ui": {
+    "close": "Close",
+    "next": "Next",
+    "panels": "Choose a panel",
+    "skip": "Skip to content",
+    "switchLabel": "Español",
+    "switchAria": "View the site in Spanish",
+    "openAll": "Open all",
+    "closeAll": "Close all",
+    "learned": "Key learning",
+    "downloadCv": "Download CV (PDF)",
+    "cvFile": "descargas/CV_Alberto_Cobaleda_EN_web.pdf",
+    "stops": "My stops"
+  },
+  "person": {
+    "name": "Alberto Cobaleda Lluch",
+    "city": "Barcelona",
+    "email": "albertocobaledalluch8@gmail.com",
+    "linkedinText": "linkedin.com/in/albertocobaledalluch-marketing",
+    "linkedinUrl": "https://www.linkedin.com/in/albertocobaledalluch-marketing"
+  },
+  "intro": {
+    "tagline": "Communications and marketing in the pharmaceutical industry",
+    "lead": "I’m from Málaga and I work in Barcelona as a Corporate Affairs Graduate at Sanofi. I hold a degree in Global Marketing Management and an MBA in Leadership in the Pharmaceutical and Biotechnology Industry. I have lived in the United States and South Korea.",
+    "facts": [
+      {
+        "icon": "languages",
+        "label": "Languages",
+        "text": "Native Spanish. English at C1 level, with a Cambridge B2 certificate."
+      },
+      {
+        "icon": "chart",
+        "label": "Skills",
+        "text": "Market research, data analysis, keyword strategy and SEO."
+      }
+    ]
+  },
+  "sections": {
+    "timeline": "Background",
+    "projects": "Projects",
+    "story": "My story",
+    "next": "Where I’m heading",
+    "contact": "Contact"
+  },
+  "hints": {
+    "timeline": "Work experience and education",
+    "projects": "Master’s and bachelor’s projects",
+    "story": "Personal profile and motivation",
+    "next": "Career goal",
+    "contact": "Email, LinkedIn and CV"
+  },
+  "photo": {
+    "src": "assets/malaga.jpg",
+    "caption": "Málaga, from Gibralfaro Castle. Photo by Diego Delso",
+    "credit": "Cover photo: Diego Delso, delso.photo, licence CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_de_M%C3%A1laga_desde_el_castillo_de_Gibralfaro,_Espa%C3%B1a,_2023-05-20,_DD_113.jpg"
+  },
+  "route": [
+    {
+      "place": "Málaga",
+      "year": "Home",
+      "id": ""
+    },
+    {
+      "place": "Long Island",
+      "year": "2017",
+      "id": "longisland"
+    },
+    {
+      "place": "Pennsylvania",
+      "year": "2018",
+      "id": "palisades"
+    },
+    {
+      "place": "Málaga",
+      "year": "2021",
+      "id": "esic"
+    },
+    {
+      "place": "Daejeon",
+      "year": "2024",
+      "id": "solbridge"
+    },
+    {
+      "place": "Madrid",
+      "year": "2025",
+      "id": "ephos"
+    },
+    {
+      "place": "Barcelona",
+      "year": "2026",
+      "id": "sanofi"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "sanofi",
+      "icon": "megaphone",
+      "kind": "work",
+      "year": "2026",
+      "org": "Sanofi, Spain Graduate Program",
+      "place": "Barcelona",
+      "role": "Corporate Affairs Graduate (Communications and Public Affairs)",
+      "dates": "Oct 2026 – present",
+      "hook": "Corporate communications, patients and public affairs",
+      "note": "12-month graduate programme in Corporate Affairs.",
+      "bullets": [
+        "Work on social media and patient communications",
+        "Take part in patient meetings and events",
+        "Monitor the news"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "ephos",
+      "icon": "graduation",
+      "kind": "study",
+      "year": "2025",
+      "org": "Talento Ephos",
+      "place": "Madrid",
+      "role": "MBA in Leadership in the Pharmaceutical and Biotechnology Industry",
+      "dates": "Oct 2025 – Jul 2026",
+      "hook": "Specialisation in the pharmaceutical and biotechnology industry",
+      "note": "Master’s group project: launch plan for a drug in the Spanish hospital market. More detail under Projects.",
+      "cvBullets": [
+        "Master’s group project (academic case set by the programme, AURENIX Therapeutics): 2026-2031 launch plan for KYRENZA® (talerizumab), a monoclonal antibody for immune-mediated inflammatory diseases, in the Spanish hospital market",
+        "Outcome: five macro-strategies rolled out into Marketing, Communications, Medical, Sales and Market Access plans"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "pitote",
+      "icon": "dining",
+      "kind": "work",
+      "year": "2025",
+      "org": "Restaurante Santo Pitote",
+      "place": "Málaga",
+      "role": "Reservations and Operations Coordinator",
+      "dates": "Jun 2025 – Aug 2025",
+      "hook": "Customer service and operations coordination",
+      "bullets": [
+        "Managed reservations and customer service at a mid-to-high-end restaurant, optimising table turnover",
+        "Coordinated spaces and resources for special events in periods of high demand"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "solbridge",
+      "icon": "globe",
+      "kind": "study",
+      "year": "2024",
+      "org": "SolBridge International School of Business",
+      "place": "Daejeon, South Korea",
+      "role": "International semester",
+      "dates": "Aug 2024 – Dec 2024",
+      "hook": "International education in Asia",
+      "note": "Semester in South Korea during my degree at ESIC University.",
+      "learned": "Daily use of English and adapting to a different academic and cultural environment."
+    },
+    {
+      "id": "brisa",
+      "icon": "ticket",
+      "kind": "work",
+      "year": "2024",
+      "org": "Brisa Muelle Uno Festival",
+      "place": "Málaga",
+      "role": "Marketing and Operations Assistant",
+      "dates": "Jun 2024 – Jul 2024",
+      "hook": "Market analysis and event operations",
+      "bullets": [
+        "Analysed the market and defined the target audience, the basis for the marketing strategy",
+        "Supervised the day-to-day running of the event"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "bilba",
+      "icon": "chart",
+      "kind": "work",
+      "year": "2024",
+      "org": "Sinerba Holding (BILBA)",
+      "place": "Málaga",
+      "role": "Junior Marketing and Communications Assistant",
+      "dates": "Feb 2024 – Aug 2024",
+      "hook": "SEO and campaign tracking",
+      "bullets": [
+        "Produced weekly reports with SEO data to improve web visibility and identify ranking opportunities",
+        "Worked with internal databases to track campaign performance"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "esic",
+      "icon": "book",
+      "kind": "study",
+      "year": "2021",
+      "org": "ESIC University",
+      "place": "Málaga and Madrid",
+      "role": "Bachelor’s Degree in Global Marketing Management",
+      "dates": "Sept 2021 – May 2025",
+      "hook": "Marketing education with an international focus",
+      "note": "Degree completed between Málaga and Madrid, with a semester in South Korea. Bachelor’s thesis on PRIME Hydration. More detail under Projects.",
+      "cvBullets": [
+        "Bachelor’s thesis: “PRIME Hydration in Spain: strategies to lead the functional drinks market”"
+      ],
+      "learned": ""
+    },
+    {
+      "id": "palisades",
+      "icon": "school",
+      "kind": "study",
+      "year": "2018",
+      "org": "Palisades High School",
+      "place": "Pennsylvania, USA",
+      "role": "School year abroad",
+      "dates": "Aug 2018 – Jul 2019",
+      "hook": "Academic year in the United States",
+      "note": "Full school year at a high school in Pennsylvania.",
+      "learned": "Command of everyday English and independence away from home."
+    },
+    {
+      "id": "longisland",
+      "icon": "plane",
+      "kind": "study",
+      "year": "2017",
+      "org": "Summer programme",
+      "place": "Long Island, New York",
+      "role": "Stay in the United States",
+      "dates": "May 2017 – Jul 2017",
+      "hook": "International programme in the United States",
+      "note": "Summer programme in Long Island, New York.",
+      "learned": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "tfm",
+      "icon": "flask",
+      "year": "2026",
+      "title": "Launch plan for KYRENZA® (talerizumab)",
+      "subtitle": "Master’s final project, Talento Ephos",
+      "hook": "Positioning, market access and differentiation",
+      "intro": "A 2026-2031 launch plan for a monoclonal antibody for immune-mediated inflammatory diseases in the Spanish hospital market. It is an academic case, AURENIX Therapeutics, set by the master’s programme.",
+      "points": [
+        {
+          "icon": "question",
+          "label": "Questions",
+          "text": "How to position it, and which access and differentiation strategy to follow."
+        },
+        {
+          "icon": "search",
+          "label": "Analysis",
+          "text": "PESTEL, market, competitors, Patient Journey, Customer Journey and SWOT."
+        },
+        {
+          "icon": "target",
+          "label": "Outcome",
+          "text": "Five macro-strategies rolled out into Marketing, Communications, Medical, Sales and Market Access plans, plus a digital ecosystem and a contingency plan."
+        },
+        {
+          "icon": "users",
+          "label": "My part",
+          "text": "We did it as a group, and everyone worked on every part."
+        }
+      ]
+    },
+    {
+      "id": "tfg",
+      "icon": "bottle",
+      "year": "2025",
+      "title": "PRIME Hydration in Spain",
+      "subtitle": "Bachelor’s thesis, ESIC University",
+      "hook": "Marketing strategy for functional drinks",
+      "intro": "Bachelor’s thesis: “PRIME Hydration in Spain: strategies to lead the functional drinks market”.",
+      "points": [
+
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "people",
+      "icon": "users",
+      "title": "Working with people",
+      "text": [
+        "Direct contact with people has been a constant in my career: customer service at Restaurante Santo Pitote, the day-to-day supervision of the Brisa Muelle Uno Festival and, now, patient meetings at Sanofi."
+      ]
+    },
+    {
+      "id": "calm",
+      "icon": "scales",
+      "title": "Emotional management",
+      "text": [
+        "Coordinating reservations and events at times of high demand means staying calm, setting priorities and understanding how the other person feels.",
+        "I bring the same care to my current work, in contact with patients."
+      ]
+    },
+    {
+      "id": "abroad",
+      "icon": "compass",
+      "title": "International experience",
+      "text": [
+        "I have studied in Pennsylvania (2018-2019) and in Daejeon, South Korea (2024), and attended a summer programme in Long Island, New York (2017).",
+        "These stays gave me a C1 level of English and the ability to adapt to new environments."
+      ]
+    },
+    {
+      "id": "health",
+      "icon": "heartbeat",
+      "title": "Commitment to healthcare",
+      "text": [
+        "I have a family connection to healthcare and a personal interest in supporting the most vulnerable people.",
+        "That is why I steered my marketing background towards the sector, with an MBA in the pharmaceutical and biotechnology industry, and today I work in patient communications."
+      ]
+    }
+  ],
+  "next": [
+    "I am currently building my career at Sanofi, in Corporate Affairs, where I work on patient communications and take part in meetings and events.",
+    "Within the pharmaceutical industry, I am interested in growing towards sales and product marketing, as a sales representative or in marketing teams.",
+    "My profile combines a marketing education, specialisation in the pharmaceutical sector and experience in communications and customer service."
+  ],
+  "contact": "If you would like to get in touch, you can reach me by email or on LinkedIn.",
+  "cv": {
+    "docTitle": "Alberto Cobaleda Lluch – CV",
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
+    "languagesTitle": "Languages",
+    "otherTitle": "Additional Information",
+    "experience": [
+      "sanofi",
+      "pitote",
+      "brisa",
+      "bilba"
+    ],
+    "education": [
+      "ephos",
+      "esic",
+      "solbridge",
+      "palisades"
+    ],
+    "languages": [
+      {
+        "label": "Spanish",
+        "text": "native"
+      },
+      {
+        "label": "English",
+        "text": "C1 level; Cambridge B2 certificate"
+      }
+    ],
+    "other": [
+      {
+        "label": "Skills",
+        "text": "market research, data analysis, keyword strategy, SEO"
+      },
+      {
+        "label": "Professional interest",
+        "text": "growing towards sales and product marketing in the pharmaceutical industry"
+      },
+      {
+        "label": "Mobility",
+        "text": "category B driving licence, available to travel and relocate"
+      }
+    ]
+  }
+}

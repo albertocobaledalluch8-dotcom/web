@@ -1,0 +1,12 @@
+# CV con teléfono y datos privados
+cv/
+privado/
+
+# Cualquier Word o PDF (incluido el CV antiguo), salvo los CV de la web sin teléfono
+*.doc
+*.docx
+*.pdf
+!descargas/*_web.pdf
+
+.claude/
+.DS_Store
